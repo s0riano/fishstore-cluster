@@ -1,11 +1,11 @@
 package com.fishtore.transaction.service;
 
 
+import com.fishtore.transaction.dto.TransactionDTO;
 import com.fishtore.transaction.pricing.PriceVerificationService;
 import com.fishtore.transaction.transaction.Transaction;
 import com.fishtore.transaction.transaction.TransactionItem;
 import com.fishtore.transaction.transaction.TransactionRepository;
-import dto.TransactionDTO;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 import java.util.stream.Collectors;
 
-@Service
+
 public class OrderPlacementService {
 
     private static final Logger logger = LoggerFactory.getLogger(OrderPlacementService.class);
